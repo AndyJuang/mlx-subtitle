@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Runtime logs
+launch.log
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Transcripts saved to Desktop
+逐字稿_*.txt
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
